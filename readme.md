@@ -63,36 +63,10 @@ Cypress is a desktop application that is installed on your computer. The desktop
 
 > [more info here](https://docs.cypress.io/guides/getting-started/installing-cypress.html#System-requirements)
 
-## Install Node
-
-## OSX
-Using [a package](http://nodejs.org/#download)
-
-> Simply [download Macintosh Installer](http://nodejs.org/#download).
-
-Using [homebrew](https://github.com/mxcl/homebrew):
-
-    brew install node
-
-**Warning:** brew installs are known to be buggy
-
-Using [macports](http://www.macports.org/):
-
-    port install nodejs  
-
-## Windows
-
-Using [a package](http://nodejs.org/#download)
-
-> Simply [download Windows Installer](http://nodejs.org/#download).
-
-Using [chocolatey](http://chocolatey.org) to install [Node](http://chocolatey.org/packages/nodejs):  
-
-    cinst nodejs  
-
-or for [full install with NPM](http://chocolatey.org/packages/nodejs.install):  
-
-    cinst nodejs.install
+## Pre-requisites 
+    Follow below links and set up node and git.
+* [How to Install and Use Node.js and npm (Mac, Windows, Linux)](https://www.taniarascia.com/how-to-install-and-use-node-js-and-npm-mac-and-windows/)
+* [How to set up Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ## Clone and get started
 
