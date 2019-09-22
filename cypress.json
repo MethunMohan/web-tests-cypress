@@ -1,0 +1,22 @@
+{
+    "projectId": "Methun's Assignment for Flybuys",
+    "env": {
+        "prod": "https://www.flybuys.co.nz/"
+    },
+    "watchForFileChanges": false,
+    "defaultCommandTimeout": 40000,
+    "pageLoadTimeout": 40000,
+    "chromeWebSecurity": false,
+    "eyes": {
+        "appName": "Flybuys1",
+        "batchName": "Flybuys1",
+        "failCypressOnDiff": false,
+        "isDisabled": true
+    },
+    
+    "reporter": "cypress-multi-reporters",
+    "reporterOptions": {
+      "configFile": "reporterOpts.json"
+    }
+   
+}
