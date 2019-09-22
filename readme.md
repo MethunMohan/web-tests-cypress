@@ -66,6 +66,7 @@ Cypress is a desktop application that is installed on your computer. The desktop
 ## Pre-requisites 
     Follow below links and set up node and git.
 * [How to Install and Use Node.js and npm (Mac, Windows, Linux)](https://www.taniarascia.com/how-to-install-and-use-node-js-and-npm-mac-and-windows/)
+>Versions I have used `node:v10.15.3` and `npm:6.4.1`. 
 * [How to set up Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ## Clone and get started
@@ -82,7 +83,7 @@ Cypress is a desktop application that is installed on your computer. The desktop
 5. **`git clone https://github.com/methun91/web-tests-cypress.git`** - Clone this repository.
 6. **`cd web-tests-cypress`** 
 7. **`npm install`** - get all locally required dependencies under node_modules 
-> Versions I have used `node:v10.15.3` and `npm:6.4.1`
+> This step might take a while only during first time setup.
 
 > You would need to register as a free user on [Applitools website](https://applitools.com/users/login) to view the visual test results. Once you register and login you can find the `APPLITOOLS_API_KEY` from My API key option. But for this assignment I dont want to complicate things.
 > [Login here](https://eyes.applitools.com/?accountId=_OCJOMUApEelKV7PznnJHA%7e%7e&userName=jici%40itfast.net&source=&) with password "Flubuys@2019". Secrets in git are bad, I am deliberatly doing this to make it easy for you.
