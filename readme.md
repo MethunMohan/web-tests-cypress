@@ -97,24 +97,25 @@ Follow the below steps in order using a Terminal or Command prompt.
 
 1. **`cd`** - navigate to a path you want to clone this framework e.g.`" Windows: cd C:\ "` or `"MAC: 'cd /Users/{username}/'"`
 
-2. **`mkdir automation`**  -  create a new directory with name automation*
+2. **`mkdir automation`**  -  create a new directory with name automation
 
 3. **`cd automation`** - navigate to the folder named automation 
 
-4. **`git init`** - initialise empty git repo*
-5. **`git clone https://github.com/methun91/cypress-ui.git`** - Clone this repository.
-6. **`npm install`** - get all locally required dependencies under node_modules
+4. **`git init`** - initialise empty git repo
+5. **`git clone https://github.com/methun91/web-tests-cypress.git`** - Clone this repository.
+6. **`cd web-tests-cypress`** 
+7. **`npm install`** - get all locally required dependencies under node_modules
 
 > You would need to register as a free user on [Applitools website](https://applitools.com/users/login) to view the visual test results. Once you register and login you can find the `APPLITOOLS_API_KEY` from My API key option. But for this assignment I dont want to complicate things.
 > [Login here](https://eyes.applitools.com/?accountId=_OCJOMUApEelKV7PznnJHA%7e%7e&userName=jici%40itfast.net&source=&) with password "Flubuys@2019". Secrets in git are bad, I am deliberatly doing this to make it easy for you.
 
-7. Set the `APPLITOOLS_API_KEY` environment variable on your computer to value `7LpHgSRrtiiAdH5fg6mkDFhmdilvabMF0Di4ORlu3tc110` 
+8. Set the `APPLITOOLS_API_KEY` environment variable on your computer to value `7LpHgSRrtiiAdH5fg6mkDFhmdilvabMF0Di4ORlu3tc110` 
 
 For Mac and Linux terminals: `export APPLITOOLS_API_KEY=APPLITOOLS_API_KEY_VALUE` 
 For Windows command prompt: `set APPLITOOLS_API_KEY=APPLITOOLS_API_KEY_VALUE` 
 For Windows PowerShell: `set-Variable -Name "APPLITOOLS_API_KEY" -Value "APPLITOOLS_API_KEY_VALUE"` 
 
-8. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console.
+9. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console. 
 
 ## Results
 
@@ -123,8 +124,10 @@ For Windows PowerShell: `set-Variable -Name "APPLITOOLS_API_KEY" -Value "APPLITO
 * Html reports will be generated in the folder `mochawesome-report`
 
 ### Visual test reports
-* Login into applitools website using the details in step 6
+* Login into applitools website using the details in step 7
 
 *Note:*
 
 * By default *Applitools eyes* is disabled. You can enable it by changing the value of `eyes.isDisabled` to `false` in the `cypress.json` file
+
+ * If you want to open cypress use `cypress open`
