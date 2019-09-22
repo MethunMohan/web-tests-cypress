@@ -1,16 +1,19 @@
-# Cypress-ui
+# web-tests-cypress
+This project is written in Javascript using Cypress and Applitools eyes.
 
 ## Task Given
 
-Develop a set of tests to check whether Fly Buys works following a new software release
-Assume that the website at FlyBuys.co.nz is correct and write tests that check we have like-for-like
+* Develop a set of tests to check whether Fly Buys works following a new software release
+* Assume that the website at FlyBuys.co.nz is correct and write tests that check we have like-for-like
 functionality with the next release.
 
-#### Hints
+*Hints*
 
-What would be your highest priority tests?
-How might you ensure non-programmers can find out what is tested?
-Are there any frameworks you would use? Why? 
+* What would be your highest priority tests?
+* How might you ensure non-programmers can find out what is tested?
+* Are there any frameworks you would use? Why? 
+
+> I hope solution below would answer these questions.
 
 ## Soulution:
 
