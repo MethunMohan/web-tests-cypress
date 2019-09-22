@@ -116,12 +116,15 @@ For Windows PowerShell: `set-Variable -Name "APPLITOOLS_API_KEY" -Value "APPLITO
 
 8. **`npm run e2e`** to run all the tests. You will see the tests running in chrome and the logs appearing in the console.
 
-### Note:
-
-* By default *Applitools eyes* is disabled. You can enable it by changing the value of `eyes.isDisabled` to `false` in the `cypress.json` file
-
 ## Results
 
 * Screenshots will be automatically appearing under the `screenshot` directory if something goes wrong.
 * Cypress can also produce vedios if you are using electron browser instead of chrome.
 * Html reports will be generated in the folder `mochawesome-report`
+
+### Visual test reports
+* Login into applitools website using the details in step 6
+
+*Note:*
+
+* By default *Applitools eyes* is disabled. You can enable it by changing the value of `eyes.isDisabled` to `false` in the `cypress.json` file
