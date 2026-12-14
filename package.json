@@ -14,7 +14,7 @@
   "author": "Methun Mohan",
   "license": "ISC",
   "dependencies": {
-    "@applitools/eyes-cypress": "^3.7.5",
+    "@applitools/eyes-cypress": "^3.68.3",
     "cypress": "^3.4.1",
     "request": "^2.88.0"
   },
@@ -25,7 +25,7 @@
     "mochawesome-report-generator": "^4.0.1",
     "cypress-multi-reporters": "^1.2.1",
     "mocha-junit-reporters": "^1.23.6",
-    "@applitools/eyes-cypress": "^3.7.5",
+    "@applitools/eyes-cypress": "^3.68.3",
     "cypress": "^3.4.1",
     "request": "^2.88.0"
   }
