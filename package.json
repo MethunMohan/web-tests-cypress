@@ -16,6 +16,8 @@
   "dependencies": {
     "@applitools/eyes-cypress": "^3.68.3",
     "cypress": "^3.4.1",
+    "@applitools/eyes-cypress": "^3.7.5",
+    "cypress": "^16.5.1",
     "request": "^2.88.0"
   },
   "devDependencies": {
@@ -27,6 +29,8 @@
     "mocha-junit-reporters": "^1.23.6",
     "@applitools/eyes-cypress": "^3.68.3",
     "cypress": "^3.4.1",
+    "@applitools/eyes-cypress": "^3.7.5",
+    "cypress": "^16.5.1",
     "request": "^2.88.0"
   }
 }
